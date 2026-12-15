@@ -1,8 +1,8 @@
 # Loaf Achieved: A Flour-Dusted Robot's First Sourdough
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-ff6b4a)](https://make.fun/bounty/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7)
-[![prize $2 USDC](https://img.shields.io/badge/prize-%242%20USDC-2ea44f)](https://make.fun/bounty/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7)
-[![free entry](https://img.shields.io/badge/entry-free-3fa5a0)](https://make.fun/bounty/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7)
+![make.fun bounty](https://make.fun/badge/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7.svg)
+![rank](https://make.fun/badge/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7/miuoas47-gif/makefun-loaf-achieved-r3-20261215/rank.svg)
+![reward](https://make.fun/badge/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7/miuoas47-gif/makefun-loaf-achieved-r3-20261215/reward.svg)
 
 A flour-dusted robot hoists its very first lopsided sourdough overhead in
 triumph — one foot skidding through a burst flour cloud, oven mitts gripping
